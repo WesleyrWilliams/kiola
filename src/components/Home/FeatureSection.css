@@ -28,6 +28,8 @@
 .feature-text h2 {
     font-size: 2rem;
     margin-bottom: 45px;
+    color: #9c6644;
+    font-weight: 700;
 }
 
 .feature-text p {

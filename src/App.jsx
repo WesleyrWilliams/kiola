@@ -11,6 +11,8 @@ import Cart from './components/Pages/Cart.jsx';
 import Checkout from './components/Pages/Checkout.jsx'; // ✅ Added
 import PaymentSuccess from './components/Pages/PaymentSuccess.jsx'; // ✅
 import Home from './components/Home/Home.jsx';
+import About from './components/Pages/About.jsx';
+import Contact from './components/Pages/Contact.jsx';
 
 function App() {
   const [cartItems, setCartItems] = useState([]);
@@ -47,7 +49,8 @@ function App() {
         <Route path="/cart" element={<Cart items={cartItems} removeFromCart={removeFromCart} />} />
         <Route path="/checkout" element={<Checkout cartItems={cartItems} />} /> {/* ✅ */}
         <Route path="/payment-success" element={<PaymentSuccess clearCart={() => setCartItems([])} />} />
-
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
       <Footer />
     </div>

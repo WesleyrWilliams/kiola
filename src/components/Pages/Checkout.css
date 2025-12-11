@@ -1,28 +1,31 @@
 /* Checkout Page Styles */
 .checkout-container {
-  max-width: 900px;
-  margin: 2rem auto;
-  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
   background: #fff;
-  min-height: 60vh;
+  min-height: 80vh;
+  padding-top: 100px;
 }
 
 .checkout-header {
   text-align: center;
-  margin-bottom: 3rem;
-  padding-bottom: 1.5rem;
+  margin-bottom: 4rem;
+  padding-bottom: 2rem;
   border-bottom: 2px solid #e5e5e5;
 }
 
 .checkout-header h2 {
-  font-size: 2.2rem;
+  font-size: 2.8rem;
   color: #111;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
 .checkout-header p {
   color: #666;
-  font-size: 1rem;
+  font-size: 1.2rem;
 }
 
 .checkout-empty {
@@ -64,16 +67,26 @@
   padding: 0;
   margin: 0;
   background: #f9f9f9;
-  border-radius: 10px;
-  padding: 1.5rem;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
 .checkout-item {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1rem 0;
+  padding: 1.5rem 0;
   border-bottom: 1px solid #e5e5e5;
+  transition: background-color 0.2s ease;
+}
+
+.checkout-item:hover {
+  background-color: rgba(255, 255, 255, 0.5);
+  margin: 0 -1rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  border-radius: 8px;
 }
 
 .checkout-item:last-child {
@@ -103,10 +116,11 @@
 
 /* Order Summary */
 .order-summary {
-  background: #f9f9f9;
-  padding: 2rem;
-  border-radius: 10px;
+  background: linear-gradient(135deg, #fdfbf7 0%, #f5ede4 100%);
+  padding: 2.5rem;
+  border-radius: 16px;
   margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .order-summary h3 {
@@ -134,13 +148,18 @@
 
 /* Customer Form */
 .customer-form {
-  margin-bottom: 2rem;
+  margin-bottom: 2.5rem;
+  background: #f9f9f9;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
 .customer-form h3 {
-  font-size: 1.4rem;
+  font-size: 1.6rem;
   margin-bottom: 1.5rem;
   color: #111;
+  font-weight: 700;
 }
 
 .form-group {
@@ -157,17 +176,19 @@
 
 .form-group input {
   width: 100%;
-  padding: 0.9rem 1.2rem;
-  border: 2px solid #ddd;
+  padding: 1rem 1.2rem;
+  border: 2px solid #e5e5e5;
   border-radius: 8px;
   font-size: 1rem;
-  transition: border-color 0.3s ease;
+  transition: all 0.3s ease;
   box-sizing: border-box;
+  background: #ffffff;
 }
 
 .form-group input:focus {
   outline: none;
-  border-color: #111;
+  border-color: #9c6644;
+  box-shadow: 0 0 0 3px rgba(156, 102, 68, 0.1);
 }
 
 .form-group input::placeholder {
@@ -213,11 +234,12 @@
   align-items: center;
   justify-content: center;
   gap: 1rem;
-  margin-top: 2rem;
+  margin-top: 2.5rem;
   padding: 1.5rem;
-  background: #f0f9ff;
-  border-radius: 8px;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  border-radius: 12px;
   border: 1px solid #bfdbfe;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
 .security-info .icon {
@@ -226,28 +248,72 @@
 
 .security-info p {
   color: #1e40af;
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   margin: 0;
+  font-weight: 500;
 }
 
 /* Responsive */
 @media (max-width: 768px) {
   .checkout-container {
-    padding: 1rem;
+    padding: 2rem 1rem;
+    padding-top: 90px;
+  }
+
+  .checkout-header {
+    margin-bottom: 3rem;
+  }
+
+  .checkout-header h2 {
+    font-size: 2.2rem;
+  }
+
+  .checkout-header p {
+    font-size: 1.1rem;
+  }
+
+  .checkout-items-list {
+    padding: 1.5rem;
+  }
+
+  .checkout-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .checkout-item:hover {
+    margin: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .order-summary {
+    padding: 2rem 1.5rem;
+  }
+
+  .customer-form {
+    padding: 2rem 1.5rem;
+  }
+
+  .summary-row.total {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .checkout-container {
+    padding: 1.5rem 1rem;
+    padding-top: 90px;
   }
 
   .checkout-header h2 {
     font-size: 1.8rem;
   }
 
-  .checkout-item {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.5rem;
-  }
-
-  .summary-row.total {
-    font-size: 1.3rem;
+  .order-summary,
+  .customer-form {
+    padding: 1.5rem 1rem;
   }
 }
 

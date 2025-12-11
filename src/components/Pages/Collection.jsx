@@ -1,51 +1,49 @@
 import { Link } from 'react-router-dom';
+import './Collection.css';
 
 const products = [
   {
     id: 1,
     name: 'Evalon Pierce & Ward Bentwood Chair - Kiola',
     image: 'https://woodenbazar.com/cdn/shop/files/pierce-ward-bentwood-chair-3-xl.jpg?v=1745060819',
-    price: '₦15',
+    price: '₦45,000',
+    category: 'Chairs',
   },
 ];
 
 const Collection = () => {
   return (
-    <div className="collection-page" style={{ padding: '2rem' }}>
-      <h2>Our Products</h2>
-      <div className="product-grid" style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem' }}>
+    <div className="collection-page">
+      <div className="collection-header">
+        <h1 className="collection-title">Our Collection</h1>
+        <p className="collection-subtitle">
+          Discover beautifully crafted furniture that redefines your living space
+        </p>
+      </div>
+      
+      <div className="product-grid">
         {products.map((product) => (
-          <div
-            key={product.id}
-            style={{
-              border: '1px solid #ccc',
-              borderRadius: '8px',
-              padding: '1rem',
-              width: '300px',
-              textAlign: 'center',
-              background: '#fff',
-              boxShadow: '0 2px 8px rgba(0,0,0,0.05)',
-            }}
+          <Link 
+            key={product.id} 
+            to={`/product/${product.id}`} 
+            className="product-card"
           >
-            <img
-              src={product.image}
-              alt={product.name}
-              style={{ width: '100%', height: 'auto', borderRadius: '6px' }}
-            />
-            <h3 style={{ fontSize: '1.1rem', marginTop: '0.75rem' }}>{product.name}</h3>
-            <p style={{ fontWeight: 'bold', color: '#d20000' }}>{product.price}</p>
-            <Link
-              to={`/product/${product.id}`}
-              style={{
-                display: 'inline-block',
-                marginTop: '0.5rem',
-                color: '#0070f3',
-                textDecoration: 'underline',
-              }}
-            >
-              View Details
-            </Link>
-          </div>
+            <div className="product-image-wrapper">
+              <img
+                src={product.image}
+                alt={product.name}
+                className="product-image"
+              />
+              <div className="product-overlay">
+                <span className="view-details-btn">View Details</span>
+              </div>
+            </div>
+            <div className="product-info">
+              <span className="product-category">{product.category}</span>
+              <h3 className="product-name">{product.name}</h3>
+              <p className="product-price">{product.price}</p>
+            </div>
+          </Link>
         ))}
       </div>
     </div>

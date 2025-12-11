@@ -26,10 +26,14 @@
   }
 
   .design-btn {
-    width: auto;
-    min-width: 180px;
-    padding: 12px 35px;
-    font-size: 0.95rem;
+    width: auto !important;
+    min-width: 180px !important;
+    padding: 12px 35px !important;
+    font-size: 0.95rem !important;
+    background-color: #9c6644 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 30px !important;
   }
 }
 
@@ -52,8 +56,12 @@
   }
 
   .design-btn {
-    min-width: 160px;
-    padding: 10px 30px;
-    font-size: 0.9rem;
+    min-width: 160px !important;
+    padding: 10px 30px !important;
+    font-size: 0.9rem !important;
+    background-color: #9c6644 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 30px !important;
   }
 }

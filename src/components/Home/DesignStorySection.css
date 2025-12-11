@@ -42,20 +42,34 @@
 }
 
 .design-btn {
-    height: 50px;
-    width: 14%;
-    color: #fff;
-    background-color: #dc925a;
-    border: none;
-    border-radius: 230px;
+    height: 50px !important;
+    width: 14% !important;
+    min-width: 180px !important;
+    color: #fff !important;
+    background-color: #9c6644 !important;
+    border: none !important;
+    border-radius: 30px !important;
     cursor: pointer;
-    font-weight: 600;
-    font-size: 1rem;
-    transition: background-color 0.3s ease;
+    font-weight: 600 !important;
+    font-size: 1rem !important;
+    font-family: 'Poppins', sans-serif !important;
+    padding: 0 2rem !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 12px rgba(156, 102, 68, 0.3) !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
 
 .design-btn:hover {
-    background-color: #e3a06d;
+    background-color: #7d4f35 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(156, 102, 68, 0.4) !important;
+}
+
+.design-btn:focus,
+.design-btn:focus-visible {
+    outline: none !important;
+    box-shadow: 0 4px 12px rgba(156, 102, 68, 0.3) !important;
 }
 
 @keyframes fadeIn {
