@@ -1,0 +1,49 @@
+.featuresec {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  gap: 25px;
+  background: linear-gradient(135deg, #fdfbf7 0%, #f5ede4 100%);
+}
+
+.feature-img {
+  flex: 1;
+  height: 350px;
+  width: 45%;
+  background-image: url('/src/assets/image\ copy\ 3.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+}
+
+.feature-text {
+  flex: 1;
+  width: 50%;
+}
+
+.feature-text h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.feature-text p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.feature-text button {
+  background-color: #a4622f;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.feature-text button:hover {
+  background-color: #444;
+}

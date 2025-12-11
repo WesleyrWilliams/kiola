@@ -1,0 +1,51 @@
+.feature-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 10%;
+    flex-wrap: wrap;
+    background: #ffffff;
+}
+
+.feature-image {
+    flex: 1;
+    min-width: 300px;
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    background-image: url(/src/assets/img329xl-removebg-preview.png);
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.05);
+}
+
+.feature-text {
+    flex: 1;
+    min-width: 300px;
+    height: 80%;
+}
+
+.feature-text h2 {
+    font-size: 2rem;
+    margin-bottom: 45px;
+}
+
+.feature-text p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.feature-text button {
+    background-color: #a4622f;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.feature-text button:hover {
+    background-color: #444;
+}

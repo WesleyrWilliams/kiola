@@ -1,0 +1,253 @@
+/* Checkout Page Styles */
+.checkout-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  min-height: 60vh;
+}
+
+.checkout-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #e5e5e5;
+}
+
+.checkout-header h2 {
+  font-size: 2.2rem;
+  color: #111;
+  margin-bottom: 0.5rem;
+}
+
+.checkout-header p {
+  color: #666;
+  font-size: 1rem;
+}
+
+.checkout-empty {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.checkout-empty p {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.checkout-empty a {
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 2px solid #111;
+  transition: opacity 0.3s ease;
+}
+
+.checkout-empty a:hover {
+  opacity: 0.7;
+}
+
+/* Order Items */
+.order-items {
+  margin-bottom: 2rem;
+}
+
+.order-items h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+  color: #111;
+}
+
+.checkout-items-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.checkout-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.checkout-item:last-child {
+  border-bottom: none;
+}
+
+.checkout-item-info {
+  flex: 1;
+}
+
+.checkout-item-name {
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 0.3rem;
+}
+
+.checkout-item-quantity {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.checkout-item-price {
+  font-weight: 600;
+  color: #111;
+  font-size: 1.1rem;
+}
+
+/* Order Summary */
+.order-summary {
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.order-summary h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+  color: #111;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #555;
+}
+
+.summary-row.total {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+  padding-top: 1rem;
+  border-top: 2px solid #ddd;
+  margin-top: 1rem;
+}
+
+/* Customer Form */
+.customer-form {
+  margin-bottom: 2rem;
+}
+
+.customer-form h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+  color: #111;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.9rem 1.2rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #111;
+}
+
+.form-group input::placeholder {
+  color: #999;
+}
+
+/* Payment Button */
+.payment-button-container {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.payment-button-wrapper button {
+  background: #111 !important;
+  color: #fff !important;
+  padding: 1.2rem 3rem !important;
+  border: none !important;
+  border-radius: 8px !important;
+  font-size: 1.1rem !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  width: 100% !important;
+  transition: all 0.3s ease !important;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.payment-button-wrapper button:hover:not(:disabled) {
+  background: #000 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+.payment-button-wrapper button:disabled {
+  background: #ccc !important;
+  cursor: not-allowed !important;
+  opacity: 0.6;
+}
+
+/* Security Badge */
+.security-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #f0f9ff;
+  border-radius: 8px;
+  border: 1px solid #bfdbfe;
+}
+
+.security-info .icon {
+  font-size: 1.5rem;
+}
+
+.security-info p {
+  color: #1e40af;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .checkout-container {
+    padding: 1rem;
+  }
+
+  .checkout-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .checkout-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .summary-row.total {
+    font-size: 1.3rem;
+  }
+}
+

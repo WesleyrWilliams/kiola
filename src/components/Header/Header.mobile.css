@@ -1,0 +1,45 @@
+/* Header.mobile.css */
+@media (max-width: 768px) {
+  .header {
+    padding: 0 1.2rem;
+    height: 70px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    display: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    z-index: 99;
+    text-align: center;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: 1.1rem;
+    color: #333;
+  }
+
+  .header-cta {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #222;
+    z-index: 101;
+  }
+}

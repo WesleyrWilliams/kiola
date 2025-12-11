@@ -1,0 +1,95 @@
+/* Footer.mobile.css */
+@media (max-width: 768px) {
+    .footer {
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+  
+    .footer-top {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2.5rem;
+      margin-bottom: 2rem;
+    }
+  
+    .footer-brand h2 {
+      font-size: 1.6rem;
+      color: #9c6644;
+    }
+  
+    .footer-brand p {
+      font-size: 0.9rem;
+      color: #555;
+      max-width: 90%;
+      margin: 0 auto;
+    }
+  
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .footer-links a {
+      font-size: 1rem;
+      margin: 0.4rem 0;
+      color: #444;
+    }
+  
+    .footer-social {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+  
+    .footer-social .icons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  
+    .footer-social .icons a {
+      font-size: 1.2rem;
+      margin: 0 0.5rem;
+    }
+  
+    .footer-newsletter {
+      width: 100%;
+      max-width: 100%;
+    }
+  
+    .footer-newsletter form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      width: 100%;
+    }
+  
+    .footer-newsletter input {
+      width: 100%;
+      padding: 0.6rem;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+  
+    .footer-newsletter button {
+      width: 100%;
+      padding: 0.7rem;
+      font-size: 1rem;
+      border-radius: 8px;
+      background-color: #9c6644;
+      color: #fff;
+    }
+  
+    .footer-bottom {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #777;
+      border-top: 1px solid #e0e0e0;
+      padding-top: 1rem;
+      margin-top: 1rem;
+    }
+  }
+  

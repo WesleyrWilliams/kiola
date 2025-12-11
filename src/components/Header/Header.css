@@ -1,0 +1,63 @@
+/* Header.css */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px; /* keeping your second height */
+  padding: 0 40px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  z-index: 100;
+  transition: all 0.3s ease;
+}
+
+.logo h2 {
+  font-family: 'DM Serif Display', serif;
+  font-weight: 400; 
+  font-style: normal;
+  font-size: 1.8rem;
+  color: #222; 
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #0077cc;
+}
+
+.header-cta button {
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  background-color: #dc925a;
+  color: #222;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.header-cta button:hover {
+  background-color: #444;
+}
+.menu-toggle{
+  display: none;
+}

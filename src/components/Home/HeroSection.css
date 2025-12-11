@@ -1,0 +1,145 @@
+.herocontainer {
+    position: relative;
+    height: 680px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: linear-gradient(135deg, #fdfbf7 0%, #f5ede4 50%, #efe6db 100%);
+}
+
+.heroimgcon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 0;
+    padding-top: 200px;
+    padding-left: 110px;
+}
+
+.heroimg1, .heroimg2, .heroimg3 {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: transparent;
+}
+
+.heroimg1 {
+    background-image: url(/src/assets/img329xl-removebg-preview.png);
+    height: 250px;
+    width: 250px;
+    margin-top: 190px;
+    margin-right: 20px;
+}
+
+.heroimg2 {
+    background-image: url(/src/assets/CoveSettee4-removebg-preview.png);
+    height: 55%;
+    width: 30%;
+    object-fit: cover;
+    margin-top: 100px;
+    padding-left: 180px;
+}
+
+.heroimg3 {
+    background-image: url(/src/assets/CoveSettee5-removebg-preview.png);
+    height: 70%;
+    width: 33%;
+    object-fit: cover;
+    margin-top: 118px;
+}
+
+.herotext {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    color: #222;
+    padding: 20px;
+    animation: fadeInUp 3s ease forwards;
+    opacity: 0;
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.hero-cta {
+    padding: 8px 20px;
+    font-size: 1rem;
+    background: linear-gradient(to right, #9c6644, #ddb892);
+    color: #050505;
+    border-color: #9d745b;
+    outline: #9a623f;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border: 20px #9c6644;
+    width: 180px;
+    height: 50px;
+}
+
+.hero-cta:hover {
+    background-color: #ddb892;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+.fade-in {
+    opacity: 1;
+}
+
+.fade-out {
+    opacity: 0;
+}
+
+@keyframes gradientCycle {
+    0% {
+        background-image: linear-gradient(to right, #9c6644, #ddb892);
+    }
+    33% {
+        background-image: linear-gradient(to right, #ddb892, #deab90);
+    }
+    66% {
+        background-image: linear-gradient(to right, #deab90, #9d9e9f);
+    }
+    100% {
+        background-image: linear-gradient(to right, #9c6644, #ddb892);
+    }
+}
+
+.animated-word {
+    position: relative;
+    width: 120px; 
+    text-align: left;
+    background: linear-gradient(to right, #9c6644, #ddb892);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientCycle 6s infinite linear;
+    transition: opacity 0.4s ease-in-out;
+    white-space: nowrap;
+}

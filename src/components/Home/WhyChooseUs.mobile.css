@@ -1,0 +1,63 @@
+/* WhyChooseUs Mobile */
+@media (max-width: 768px) {
+  .why-choose-us {
+    padding: 50px 1.5rem;
+  }
+
+  .why-choose-us h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .accordion {
+    gap: 1rem;
+  }
+
+  .accordion-item {
+    padding: 1.2rem;
+  }
+
+  .accordion-header {
+    gap: 0.8rem;
+  }
+
+  .accordion-header .icon {
+    font-size: 1.5rem;
+  }
+
+  .accordion-header h3 {
+    font-size: 1.1rem;
+  }
+
+  .accordion-body {
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .why-choose-us {
+    padding: 40px 1rem;
+  }
+
+  .why-choose-us h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .accordion-item {
+    padding: 1rem;
+  }
+
+  .accordion-header .icon {
+    font-size: 1.3rem;
+  }
+
+  .accordion-header h3 {
+    font-size: 1rem;
+  }
+
+  .accordion-body {
+    font-size: 0.9rem;
+  }
+}

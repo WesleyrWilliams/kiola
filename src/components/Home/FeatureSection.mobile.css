@@ -1,0 +1,62 @@
+/* Feature Section Mobile */
+@media (max-width: 768px) {
+  .feature-section {
+    flex-direction: column;
+    padding: 50px 5%;
+    gap: 30px;
+  }
+
+  .feature-image {
+    min-width: 100%;
+    width: 100%;
+    height: 300px;
+  }
+
+  .feature-text {
+    min-width: 100%;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .feature-text h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+
+  .feature-text p {
+    font-size: 1rem;
+    margin-bottom: 25px;
+  }
+
+  .feature-text button {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .feature-section {
+    padding: 40px 5%;
+    gap: 25px;
+  }
+
+  .feature-image {
+    height: 250px;
+  }
+
+  .feature-text h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+
+  .feature-text p {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+  }
+
+  .feature-text button {
+    max-width: 250px;
+    padding: 10px 20px;
+  }
+}

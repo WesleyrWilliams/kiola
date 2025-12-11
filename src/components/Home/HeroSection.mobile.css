@@ -1,0 +1,85 @@
+/* Hero Section Mobile - Responsive */
+@media (max-width: 768px) {
+  .herocontainer {
+    height: 600px;
+    overflow:hidden;
+    
+    
+
+  }
+
+  .heroimgcon {
+    padding: 0;
+    padding-top: 120px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+  }
+
+  /* Hide first and third chairs on mobile - show only middle chair */
+  .heroimg1,
+  .heroimg3 {
+    display: none;
+  }
+
+  .heroimg2 {
+    width: 70% !important;
+    max-width: 350px;
+    height: 350px !important;
+ 
+  }
+
+  .herotext {
+    padding: 15px;
+    margin-top: 20px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+    margin-bottom: 25px;
+    max-width: 90%;
+  }
+
+  .word-container {
+    min-width: 120px;
+  }
+
+  .hero-cta {
+    padding: 12px 32px;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .herocontainer {
+    height: 550px;
+  }
+
+  .heroimgcon {
+    padding-top: 100px;
+  }
+
+  .heroimg2 {
+    width: 80% !important;
+    height: 280px !important;
+  }
+
+  .hero-title {
+    font-size: 1.6rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .hero-cta {
+    width: 160px;
+    height: 45px;
+    font-size: 0.9rem;
+  }
+}
